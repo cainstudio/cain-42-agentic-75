@@ -1,0 +1,527 @@
+[
+ {
+  "sku": "CAIN-A75-001",
+  "name": "Long-Run Engineering Attestation",
+  "repo": "cain-42-a75-001-long-run-engineering-attestation",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-002",
+  "name": "Physical Autonomy Assurance Review",
+  "repo": "cain-42-a75-002-physical-autonomy-assurance-review",
+  "evidence": "SIMULATED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-003",
+  "name": "Discovery Loop Evidence Review",
+  "repo": "cain-42-a75-003-discovery-loop-evidence-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-004",
+  "name": "Proof-Carrying Change Review",
+  "repo": "cain-42-a75-004-proof-carrying-change-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-005",
+  "name": "Research Provenance Review",
+  "repo": "cain-42-a75-005-research-provenance-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-006",
+  "name": "Swarm Delegation Audit",
+  "repo": "cain-42-a75-006-swarm-delegation-audit",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-007",
+  "name": "Physical Action Twin Review",
+  "repo": "cain-42-a75-007-physical-action-twin-review",
+  "evidence": "SIMULATED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-008",
+  "name": "Robotics Release Gate Review",
+  "repo": "cain-42-a75-008-robotics-release-gate-review",
+  "evidence": "SIMULATED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-009",
+  "name": "Autonomous R&D Change Review",
+  "repo": "cain-42-a75-009-autonomous-r-d-change-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-010",
+  "name": "Failure-Driven Improvement Audit",
+  "repo": "cain-42-a75-010-failure-driven-improvement-audit",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-011",
+  "name": "Formal Artifact Review",
+  "repo": "cain-42-a75-011-formal-artifact-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-012",
+  "name": "Research Evidence Review",
+  "repo": "cain-42-a75-012-research-evidence-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-013",
+  "name": "Multi-Model Orchestration Review",
+  "repo": "cain-42-a75-013-multi-model-orchestration-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-014",
+  "name": "Memory Authority Audit",
+  "repo": "cain-42-a75-014-memory-authority-audit",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-015",
+  "name": "Context Integrity Review",
+  "repo": "cain-42-a75-015-context-integrity-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-016",
+  "name": "Memory Consolidation Review",
+  "repo": "cain-42-a75-016-memory-consolidation-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-017",
+  "name": "Portable Skill Review",
+  "repo": "cain-42-a75-017-portable-skill-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-018",
+  "name": "Enterprise Agent Governance Review",
+  "repo": "cain-42-a75-018-enterprise-agent-governance-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-019",
+  "name": "Runtime Containment Audit",
+  "repo": "cain-42-a75-019-runtime-containment-audit",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-020",
+  "name": "OS Containment Review",
+  "repo": "cain-42-a75-020-os-containment-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-021",
+  "name": "Agent Credential Review",
+  "repo": "cain-42-a75-021-agent-credential-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-022",
+  "name": "Agent Wallet Mandate Review",
+  "repo": "cain-42-a75-022-agent-wallet-mandate-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-023",
+  "name": "Vulnerability-to-Patch Proof",
+  "repo": "cain-42-a75-023-vulnerability-to-patch-proof",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-024",
+  "name": "Coding-Agent Action Gate",
+  "repo": "cain-42-a75-024-coding-agent-action-gate",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-025",
+  "name": "Fleet Governance Design Review",
+  "repo": "cain-42-a75-025-fleet-governance-design-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-026",
+  "name": "Signed Deliverable Pack",
+  "repo": "cain-42-a75-026-signed-deliverable-pack",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-027",
+  "name": "Agent Lease Review",
+  "repo": "cain-42-a75-027-agent-lease-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-028",
+  "name": "Mobile Agent Action Review",
+  "repo": "cain-42-a75-028-mobile-agent-action-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-029",
+  "name": "Personal Context Review",
+  "repo": "cain-42-a75-029-personal-context-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-030",
+  "name": "Business-System Connector Review",
+  "repo": "cain-42-a75-030-business-system-connector-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-031",
+  "name": "Context Graph Review",
+  "repo": "cain-42-a75-031-context-graph-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-032",
+  "name": "Research Retrieval Provenance",
+  "repo": "cain-42-a75-032-research-retrieval-provenance",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-033",
+  "name": "Clinical Tool Boundary Review",
+  "repo": "cain-42-a75-033-clinical-tool-boundary-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-034",
+  "name": "Regulated Workflow Evidence Review",
+  "repo": "cain-42-a75-034-regulated-workflow-evidence-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-035",
+  "name": "Real-Time Agent Gate Review",
+  "repo": "cain-42-a75-035-real-time-agent-gate-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-036",
+  "name": "Threat Investigation Evidence Review",
+  "repo": "cain-42-a75-036-threat-investigation-evidence-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-037",
+  "name": "Enterprise Execution Governance",
+  "repo": "cain-42-a75-037-enterprise-execution-governance",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-038",
+  "name": "Parallel Agent Run Review",
+  "repo": "cain-42-a75-038-parallel-agent-run-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-039",
+  "name": "Fast-Path Authority Review",
+  "repo": "cain-42-a75-039-fast-path-authority-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-040",
+  "name": "Creative Tool Boundary Review",
+  "repo": "cain-42-a75-040-creative-tool-boundary-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-041",
+  "name": "Creative Workflow Provenance",
+  "repo": "cain-42-a75-041-creative-workflow-provenance",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-042",
+  "name": "Background Agent Lease Review",
+  "repo": "cain-42-a75-042-background-agent-lease-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-043",
+  "name": "Physical Schedule Assurance Review",
+  "repo": "cain-42-a75-043-physical-schedule-assurance-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-044",
+  "name": "Contract Evidence Review",
+  "repo": "cain-42-a75-044-contract-evidence-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-045",
+  "name": "Approval-Gated Remediation Review",
+  "repo": "cain-42-a75-045-approval-gated-remediation-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-046",
+  "name": "Ontology & Policy Review",
+  "repo": "cain-42-a75-046-ontology-policy-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-047",
+  "name": "Commerce Protocol Authority Review",
+  "repo": "cain-42-a75-047-commerce-protocol-authority-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-048",
+  "name": "Agent Checkout Mandate Review",
+  "repo": "cain-42-a75-048-agent-checkout-mandate-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-049",
+  "name": "Web Tool Definition Review",
+  "repo": "cain-42-a75-049-web-tool-definition-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-050",
+  "name": "Agent Interaction Risk Review",
+  "repo": "cain-42-a75-050-agent-interaction-risk-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-051",
+  "name": "Agent Identity Review",
+  "repo": "cain-42-a75-051-agent-identity-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-052",
+  "name": "Agent-to-Agent Deal Review",
+  "repo": "cain-42-a75-052-agent-to-agent-deal-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-053",
+  "name": "Consumer Agent Authority Review",
+  "repo": "cain-42-a75-053-consumer-agent-authority-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-054",
+  "name": "Deployment Trace Evaluation",
+  "repo": "cain-42-a75-054-deployment-trace-evaluation",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-055",
+  "name": "Memory Evaluation Review",
+  "repo": "cain-42-a75-055-memory-evaluation-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-056",
+  "name": "Benchmark Evidence Review",
+  "repo": "cain-42-a75-056-benchmark-evidence-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-057",
+  "name": "Commerce Refusal Review",
+  "repo": "cain-42-a75-057-commerce-refusal-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-058",
+  "name": "Framework Evaluation Review",
+  "repo": "cain-42-a75-058-framework-evaluation-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-059",
+  "name": "Browser Agent Control Review",
+  "repo": "cain-42-a75-059-browser-agent-control-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-060",
+  "name": "Research Toolchain Review",
+  "repo": "cain-42-a75-060-research-toolchain-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-061",
+  "name": "Domain Model Authority Review",
+  "repo": "cain-42-a75-061-domain-model-authority-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-062",
+  "name": "Local Agent Containment Review",
+  "repo": "cain-42-a75-062-local-agent-containment-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-063",
+  "name": "Chat Approval Review",
+  "repo": "cain-42-a75-063-chat-approval-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-064",
+  "name": "Agent Inventory Review",
+  "repo": "cain-42-a75-064-agent-inventory-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-065",
+  "name": "Mobile Data Boundary Review",
+  "repo": "cain-42-a75-065-mobile-data-boundary-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-066",
+  "name": "Browser Errand Review",
+  "repo": "cain-42-a75-066-browser-errand-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-067",
+  "name": "Campaign Authority Review",
+  "repo": "cain-42-a75-067-campaign-authority-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-068",
+  "name": "Third-Party Agent Review",
+  "repo": "cain-42-a75-068-third-party-agent-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-069",
+  "name": "Interop Authority Review",
+  "repo": "cain-42-a75-069-interop-authority-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-070",
+  "name": "Brand Agent Review",
+  "repo": "cain-42-a75-070-brand-agent-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-071",
+  "name": "Proactive Agent Lease Review",
+  "repo": "cain-42-a75-071-proactive-agent-lease-review",
+  "evidence": "LIBRARY",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-072",
+  "name": "Saved Workflow Review",
+  "repo": "cain-42-a75-072-saved-workflow-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-073",
+  "name": "Industrial Knowledge Review",
+  "repo": "cain-42-a75-073-industrial-knowledge-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-074",
+  "name": "Mobile Expansion Review",
+  "repo": "cain-42-a75-074-mobile-expansion-review",
+  "evidence": "PROPOSED",
+  "status": "DELIVERABLE"
+ },
+ {
+  "sku": "CAIN-A75-075",
+  "name": "Delegation Measurement Review",
+  "repo": "cain-42-a75-075-delegation-measurement-review",
+  "evidence": "LIVE",
+  "status": "DELIVERABLE"
+ }
+]
