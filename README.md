@@ -1,6 +1,6 @@
 # Agentic 75 — 75 agentic-AI developments, 75 governed products
 
-**CAIN-42 is an AGI–RSI superorganism on a Byzantine trust fabric. It doesn't read prompts; it gates actions.**
+**CAIN-42 is an experimental research platform for governed recursive self-improvement (RSI). RSI beyond first-order gains is not shown.**
 Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) · **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
 The **Agentic 75** maps the 75 defining agentic-AI developments of 2026 to the seven CAIN moats. Each is shipped as a governed product with a published rule set, a runnable engine, a signed sample and an offline verifier. The shift it describes is from "AI that can act" to **"AI that can prove it was allowed to act."**
