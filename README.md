@@ -102,3 +102,8 @@ Each product has its own repository with the signed sample, the published rules 
 | CAIN-A75-073 | Industrial Knowledge Review | [cain-42-a75-073-industrial-knowledge-review](https://github.com/cainstudio/cain-42-a75-073-industrial-knowledge-review) | DELIVERABLE |
 | CAIN-A75-074 | Mobile Expansion Review | [cain-42-a75-074-mobile-expansion-review](https://github.com/cainstudio/cain-42-a75-074-mobile-expansion-review) | DELIVERABLE |
 | CAIN-A75-075 | Delegation Measurement Review | [cain-42-a75-075-delegation-measurement-review](https://github.com/cainstudio/cain-42-a75-075-delegation-measurement-review) | DELIVERABLE |
+
+
+## CAIN-42 ecosystem and public evidence
+
+[Three-site evidence archive](https://github.com/cainstudio/cain-42-public-evidence/tree/main/ecosystem). The ecosystem inventory maps every Agentic-75 SKU to its public delivery records and the 2026-12-04 live consistency sweep. The 259 recorded checks used publisher-authored expectations, were unsigned, and do not establish current availability or independent validation.
